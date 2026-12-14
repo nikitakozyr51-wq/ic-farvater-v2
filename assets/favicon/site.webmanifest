@@ -4,19 +4,19 @@
   "description": "Дистрибьютор электронной компонентной базы в Санкт-Петербурге",
   "icons": [
     {
-      "src": "/assets/favicon/android-chrome-192x192.png",
+      "src": "/assets/favicon/android-chrome-192x192.png?v=d11eae593d",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/favicon/android-chrome-512x512.png",
+      "src": "/assets/favicon/android-chrome-512x512.png?v=d11eae593d",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/favicon/favicon.svg",
+      "src": "/assets/favicon/favicon.svg?v=d11eae593d",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
